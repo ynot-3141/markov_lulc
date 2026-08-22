@@ -1,0 +1,8 @@
+requirement
+    simple thing is that were are gonna use the pandas to read the csv, numpy to make the matrix and do the mathematics of the matrix
+    and use the scipy to use the algos if there are any that we can use.
+    important thing is to make it efficent
+
+    the main formula that we are gonna work with is of the markov chain basic fundamental the maths are required.
+    such as the basic fundamental linear algebra, and conditional probability.
+    
