@@ -1,0 +1,6 @@
+Reference \ DW,0 - Water,3 - Flooded vegetation,6 - Built-up,7 - Bare ground,8 - Snow & ice
+0 - Water,2,0,0,0,0
+3 - Flooded vegetation,0,0,0,0,0
+6 - Built-up,1,0,0,1,0
+7 - Bare ground,0,0,0,0,0
+8 - Snow & ice,0,1,0,0,0
